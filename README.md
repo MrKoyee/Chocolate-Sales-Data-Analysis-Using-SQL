@@ -798,6 +798,7 @@ ORDER BY avg_unit_price DESC;
 - Create interactive dashboards in Power BI.
 - Optimize SQL queries using indexing and query performance tuning.
 ## 👨‍💻 Author
-### Segun Olakoyenikan | Data Analyst and Storyteller
+Segun Olakoyenikan | Data Analyst and Storyteller
+
 SQL | Power BI | Advanced Excel | Python
 ### [Return Home](#-chocolate-sales-data-analysis-using-sql)
